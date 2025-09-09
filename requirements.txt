@@ -1,0 +1,10 @@
+fastapi
+pydantic
+uvicorn
+alembic
+psycopg2
+python-decouple
+python-multipart
+sqlmodel
+pyjwt
+passlib[bcrypt]
